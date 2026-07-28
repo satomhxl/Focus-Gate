@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Gate",
+  "version": "1.0.0",
+  "description": "Answer a short question before opening chosen distracting websites.",
+  "permissions": ["storage", "tabs", "webNavigation"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Focus Gate 设置" },
+  "options_page": "options.html"
+}

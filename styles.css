@@ -1,0 +1,13 @@
+:root { color-scheme: light; font-family: ui-rounded, "PingFang SC", system-ui, sans-serif; color: #18211b; background: #f3f5ed; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.challenge-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 15% 20%, #d8f0c7, transparent 30%), #f3f5ed; }
+.card, .settings { background: #fff; border: 1px solid #dce3d7; border-radius: 20px; box-shadow: 0 16px 50px #24301d18; }
+.card { width: min(460px, 100%); padding: 42px; text-align: center; }
+.settings { width: min(680px, calc(100% - 40px)); margin: 48px auto; padding: 38px; }
+h1 { margin: 5px 0 12px; font-size: 32px; letter-spacing: -.04em; }
+.eyebrow { margin: 0; color: #497033; font-size: 12px; font-weight: 800; letter-spacing: .13em; }
+.muted, .prompt { color: #687167; line-height: 1.6; }.question { margin: 24px 0; font-size: 38px; font-weight: 800; }
+form { display: flex; gap: 10px; justify-content: center; } input { min-width: 0; border: 1px solid #bbc8b5; border-radius: 10px; padding: 11px 13px; font: inherit; font-size: 16px; }
+button { border: 0; border-radius: 10px; padding: 11px 16px; background: #376a2b; color: #fff; cursor: pointer; font: inherit; font-weight: 700; }button:hover { background: #28531e; }.secondary { background: #edf1ea; color: #3d493a; }
+.feedback { min-height: 1.5em; color: #b23a2d; }.card a { display: inline-block; margin-top: 18px; color: #376a2b; }.add-site { justify-content: flex-start; margin: 24px 0 10px; }.add-site input { flex: 1; }.site-list { padding: 0; margin: 22px 0 0; list-style: none; border-top: 1px solid #e4e9e1; }.site-list li { display: flex; justify-content: space-between; align-items: center; padding: 13px 0; border-bottom: 1px solid #e4e9e1; }.question-settings { margin-top: 42px; padding-top: 28px; border-top: 1px solid #dce3d7; }.question-settings h2 { margin: 0; }.question-form { justify-content: flex-start; flex-wrap: wrap; margin-top: 20px; }.question-form input { flex: 1 1 190px; }.question-list { padding-left: 24px; }.question-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #e4e9e1; }.question-list li > span { overflow-wrap: anywhere; }.question-list div { display: flex; gap: 6px; flex-shrink: 0; }.question-list button { padding: 7px 9px; }.question-list button:disabled { cursor: not-allowed; opacity: .45; }

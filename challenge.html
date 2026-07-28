@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>完成问题后继续</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="challenge-page">
+    <main class="card">
+      <p class="eyebrow">FOCUS GATE</p>
+      <h1>暂停一下</h1>
+      <p id="destination" class="muted"></p>
+      <p id="progress" class="muted"></p>
+      <p class="prompt">依次回答完所有问题，才会继续打开网站：</p>
+      <p id="question" class="question"></p>
+      <form id="answer-form">
+        <input id="answer" type="text" autocomplete="off" required autofocus aria-label="答案" />
+        <button id="submit" type="submit">下一题</button>
+      </form>
+      <p id="feedback" class="feedback" role="status"></p>
+      <a href="options.html" target="_blank">管理拦截网站</a>
+    </main>
+    <script src="challenge.js"></script>
+  </body>
+</html>
